@@ -35,6 +35,16 @@ const christmasNovember2027 = [
     ticketLink: 'https://oslokonserthus.no/program/christmas-with-nordic-tenors-2027',
     pageUrl: '/konserter/oslo-julekonsert-2027',
   },
+  {
+    id: 202711261800,
+    name: 'Blå Grotte, Fredrikstad',
+    imageUrl: '/thumbnails/Blå_Grotte_thumb.webp',
+    date: '26. november',
+    time: '18:00',
+    isoDate: '2027-11-26T17:00:00.000Z',
+    ticketLink: 'https://blaagrotte.no/christmas-with-nordic-tenors-dm6x1by',
+    pageUrl: '/konserter/fredrikstad-julekonsert-2027',
+  },
 ]
 
 const christmasDecember2027 = [
@@ -95,6 +105,16 @@ const christmasDecember2027 = [
     isoDate: '2027-12-16T18:00:00.000Z',
     ticketLink: 'https://kulturhuset.tr.no/arrangement/nordic-tenors-2027/',
     pageUrl: '/konserter/tromso-julekonsert-2027',
+  },
+  {
+    id: 202712181800,
+    name: 'Festiviteten, Haugesund',
+    imageUrl: '/thumbnails/Festiviteten_Haugesund_thumb.webp',
+    date: '18. desember',
+    time: '18:00',
+    isoDate: '2027-12-18T17:00:00.000Z',
+    ticketLink: 'https://www.festiviteten.no/program/52110-christmas-with-nordic-tenors-2027/',
+    pageUrl: '/konserter/haugesund-julekonsert-2027',
   },
 ]
 
