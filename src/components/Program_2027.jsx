@@ -45,6 +45,16 @@ const christmasNovember2027 = [
     ticketLink: 'https://blaagrotte.no/christmas-with-nordic-tenors-dm6x1by',
     pageUrl: '/konserter/fredrikstad-julekonsert-2027',
   },
+  {
+    id: 202711291900,
+    name: 'Arendal Kulturhus',
+    imageUrl: '/thumbnails/Arendal_kulturhus_thumb.webp',
+    date: '29. november',
+    time: '19:00',
+    isoDate: '2027-11-29T18:00:00.000Z',
+    ticketLink: 'https://www.arendalkulturhus.no/program/christmas-with-nordic-tenors-2027/',
+    pageUrl: '/konserter/arendal-julekonsert-2027',
+  },
 ]
 
 const christmasDecember2027 = [
@@ -95,6 +105,16 @@ const christmasDecember2027 = [
     isoDate: '2027-12-10T17:00:00.000Z',
     ticketLink: 'https://www.kulturbadet.no/nordic-tenors-jul-m4r8kra',
     pageUrl: '/konserter/sandnessjoen-julekonsert-2027',
+  },
+  {
+    id: 202712111900,
+    name: 'Moss Kulturhus - Parkteatret',
+    imageUrl: '/thumbnails/Moss_Kulturhus_thumbnail.webp',
+    date: '11. desember',
+    time: '19:00',
+    isoDate: '2027-12-11T18:00:00.000Z',
+    ticketLink: 'https://www.mosskulturhus.no/event/christmas-with-nordic-tenors-2027/',
+    pageUrl: '/konserter/moss-julekonsert-2027',
   },
   {
     id: 202712161900,
