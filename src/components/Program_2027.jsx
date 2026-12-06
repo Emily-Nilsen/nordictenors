@@ -117,6 +117,16 @@ const christmasDecember2027 = [
     pageUrl: '/konserter/moss-julekonsert-2027',
   },
   {
+    id: 202712151800,
+    name: 'Stavanger Konserthus',
+    imageUrl: '/thumbnails/Stavanger_konserthus_thumb.webp',
+    date: '15. desember',
+    time: '18:00',
+    isoDate: '2027-12-15T17:00:00.000Z',
+    ticketLink: 'https://www.stavanger-konserthus.no/event/christmas-with-nordic-tenors-2027/',
+    pageUrl: '/konserter/stavanger-julekonsert-2027',
+  },
+  {
     id: 202712161900,
     name: 'Kulturhuset Tromsø',
     imageUrl: '/thumbnails/Kulturhuset_tromsø_thumb.webp',
