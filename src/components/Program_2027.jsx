@@ -36,6 +36,16 @@ const christmasNovember2027 = [
     pageUrl: '/konserter/oslo-julekonsert-2027',
   },
   {
+    id: 202711231800,
+    name: 'Bølgen Kulturhus, Larvik',
+    imageUrl: '/thumbnails/Bølgen_kulturhus_thumb.webp',
+    date: '23. november',
+    time: '18:00',
+    isoDate: '2027-11-23T17:00:00.000Z',
+    ticketLink: 'https://www.bolgenkulturhus.no/program/christmas-with-nordic-tenors-2027/',
+    pageUrl: '/konserter/larvik-julekonsert-2027',
+  },
+  {
     id: 202711261800,
     name: 'Blå Grotte, Fredrikstad',
     imageUrl: '/thumbnails/Blå_Grotte_thumb.webp',
