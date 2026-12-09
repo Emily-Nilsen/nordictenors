@@ -26,6 +26,16 @@ const christmasNovember2027 = [
     pageUrl: '/konserter/horten-julekonsert-2027',
   },
   {
+    id: 202711211800,
+    name: 'Alles Kulturhus, Hønefoss',
+    imageUrl: '/thumbnails/Alles-Kulturhus.webp',
+    date: '21. november',
+    time: '18:00',
+    isoDate: '2027-11-21T17:00:00.000Z',
+    ticketLink: 'https://alleskulturhus.no/arrangement/christmas-with-nordic-tenors-2',
+    pageUrl: '/konserter/honefoss-julekonsert-2027',
+  },
+  {
     id: 202711221900,
     name: 'Oslo Konserthus',
     imageUrl: '/thumbnails/Oslo_Konserthus_thumb.webp',
@@ -137,6 +147,16 @@ const christmasDecember2027 = [
     isoDate: '2027-12-12T17:00:00.000Z',
     ticketLink: 'https://www.askerkulturhus.no/program/christmas-with-nordic-tenors/',
     pageUrl: '/konserter/asker-julekonsert-2027',
+  },
+  {
+    id: 202712141900,
+    name: 'Sandnes Kulturhus',
+    imageUrl: '/thumbnails/Sandnes_kulturhus_thumb.webp',
+    date: '14. desember',
+    time: '19:00',
+    isoDate: '2027-12-14T18:00:00.000Z',
+    ticketLink: 'https://www.sandnes-kulturhus.no/program/52584-christmas-with-nordic-tenors/',
+    pageUrl: '/konserter/sandnes-julekonsert-2027',
   },
   {
     id: 202712151800,
