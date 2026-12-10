@@ -56,6 +56,16 @@ const christmasNovember2027 = [
     pageUrl: '/konserter/larvik-julekonsert-2027',
   },
   {
+    id: 202711241900,
+    name: 'Hjertnes Kulturhus, Sandefjord',
+    imageUrl: '/thumbnails/Hjertnes_kulturhus_thumb.webp',
+    date: '24. november',
+    time: '19:00',
+    isoDate: '2027-11-24T18:00:00.000Z',
+    ticketLink: 'https://hjertnes.no/program/9513-christmas-with-nordic-tenors/',
+    pageUrl: '/konserter/sandefjord-julekonsert-2027',
+  },
+  {
     id: 202711261800,
     name: 'Blå Grotte, Fredrikstad',
     imageUrl: '/thumbnails/Blå_Grotte_thumb.webp',
