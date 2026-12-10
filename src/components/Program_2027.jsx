@@ -75,6 +75,16 @@ const christmasNovember2027 = [
     ticketLink: 'https://www.arendalkulturhus.no/program/christmas-with-nordic-tenors-2027/',
     pageUrl: '/konserter/arendal-julekonsert-2027',
   },
+  {
+    id: 202711301900,
+    name: 'Nøtterøy Kulturhus',
+    imageUrl: '/thumbnails/Nøtterøy_kulturhus_thumb.webp',
+    date: '30. november',
+    time: '19:00',
+    isoDate: '2027-11-30T18:00:00.000Z',
+    ticketLink: 'https://notteroykulturhus.no/program/christmas-with-nordic-tenors/',
+    pageUrl: '/konserter/notteroy-julekonsert-2027',
+  },
 ]
 
 const christmasDecember2027 = [
