@@ -76,6 +76,16 @@ const christmasNovember2027 = [
     pageUrl: '/konserter/fredrikstad-julekonsert-2027',
   },
   {
+    id: 202711281800,
+    name: 'Kristiansand Domkirke',
+    imageUrl: '/thumbnails/Kristiansand_domkirke_thumb.webp',
+    date: '28. november',
+    time: '18:00',
+    isoDate: '2027-11-28T17:00:00.000Z',
+    ticketLink: 'https://nordic-moments-as.hoopla.no/event/kristiansandomkirke28.11.2027',
+    pageUrl: '/konserter/kristiansand-julekonsert-2027',
+  },
+  {
     id: 202711291900,
     name: 'Arendal Kulturhus',
     imageUrl: '/thumbnails/Arendal_kulturhus_thumb.webp',
