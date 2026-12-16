@@ -209,6 +209,16 @@ const christmasDecember2027 = [
     pageUrl: '/konserter/tromso-julekonsert-2027',
   },
   {
+    id: 202712171830,
+    name: 'Grieghallen, Bergen',
+    imageUrl: '/thumbnails/Grieghallen_Bergen_thumb.webp',
+    date: '17. desember',
+    time: '18:30',
+    isoDate: '2027-12-17T17:30:00.000Z',
+    ticketLink: 'https://www.ticketmaster.no/event/christmas-with-nordic-tenors-2027-billetter/1502862595',
+    pageUrl: '/konserter/bergen-julekonsert-2027',
+  },
+  {
     id: 202712181800,
     name: 'Festiviteten, Haugesund',
     imageUrl: '/thumbnails/Festiviteten_Haugesund_thumb.webp',
