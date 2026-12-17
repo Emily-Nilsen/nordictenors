@@ -12,17 +12,43 @@ import { Search } from '@/components/Search'
 import { ThemeSelector } from '@/components/ThemeSelector'
 import { Footer } from '@/components/Footer'
 import { CookieConsent } from '@/components/CookieConsent'
+import {
+  christmasDecember2027,
+  christmasNovember2027,
+  springTour2027,
+  summerShow2027,
+} from '@/components/Program_2027'
 
-// Filter past concerts based on their isoDate
+// Drop past concerts based on their isoDate and list the rest by date
 function filterNavigation(navigation) {
   const today = new Date()
-  return navigation.map((section) => ({
-    ...section,
-    links: section.links.filter((link) => {
-      // Retain links without isoDate or if isoDate is in the future
-      return !link.isoDate || new Date(link.isoDate) >= today
-    }),
-  }))
+  return (
+    navigation
+      .map((section) => ({
+        ...section,
+        links: section.links
+          // Retain links without isoDate or if isoDate is in the future
+          .filter((link) => !link.isoDate || new Date(link.isoDate) >= today)
+          .sort((a, b) => new Date(a.isoDate ?? 0) - new Date(b.isoDate ?? 0)),
+      }))
+      // Drop the heading once every concert under it has passed
+      .filter((section) => section.links.length > 0)
+  )
+}
+
+// Sidebar links for a homepage concert list. Concerts without a page of their
+// own link to their section on the homepage instead.
+function concertLinks(concerts, sectionId) {
+  return concerts
+    .filter((concert) => concert.town)
+    .map((concert) => ({
+      title: concert.town,
+      href: concert.pageUrl ?? `/#${sectionId}`,
+      enHref: concert.pageUrl ?? `/en#${sectionId}`,
+      isoDate: concert.isoDate,
+      shortDate: concert.shortDate,
+      shortDateEn: concert.shortDateEn,
+    }))
 }
 
 export const navigation = [
@@ -382,6 +408,22 @@ export const navigation = [
         isoDate: '2026-12-17T18:00:00.000Z',
       },
     ],
+  },
+
+  // 2027: built from the homepage lists in Program_2027.jsx
+  {
+    title: 'Vårturné 2027',
+    enTitle: 'Spring tour 2027',
+    links: concertLinks(springTour2027, 'liste-varturne-2027'),
+  },
+  {
+    title: 'Sommershow 2027',
+    enTitle: 'Summer show 2027',
+    links: concertLinks(summerShow2027, 'liste-sommershow-2027'),
+  },
+  {
+    title: 'Christmas with Nordic Tenors 2027',
+    links: concertLinks([...christmasNovember2027, ...christmasDecember2027]),
   },
 ]
 

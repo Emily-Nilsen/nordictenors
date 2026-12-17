@@ -50,10 +50,12 @@ export function MobileNavigation({ navigation }) {
 
     router.events.on('routeChangeComplete', onRouteChange)
     router.events.on('routeChangeError', onRouteChange)
+    router.events.on('hashChangeComplete', onRouteChange)
 
     return () => {
       router.events.off('routeChangeComplete', onRouteChange)
       router.events.off('routeChangeError', onRouteChange)
+      router.events.off('hashChangeComplete', onRouteChange)
     }
   }, [router, isOpen])
 

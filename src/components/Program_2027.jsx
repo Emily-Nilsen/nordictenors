@@ -13,11 +13,13 @@ function TicketIcon(props) {
 
 // 2027 programme on the homepage. Entries without a ticketLink show "Billetter kommer snart".
 // A list disappears by itself once every isoDate in it has passed (see Upcoming.jsx).
+// Entries with a town are also listed in the sidebar (see Layout.jsx).
 
-const christmasNovember2027 = [
+export const christmasNovember2027 = [
   {
     id: 202711201900,
     name: 'Bakkenteigen Kulturhus, Horten',
+    town: 'Horten',
     imageUrl: '/thumbnails/Bakkenteigen_Kulturhus_Horten.webp',
     date: '20. november',
     time: '19:00',
@@ -28,6 +30,7 @@ const christmasNovember2027 = [
   {
     id: 202711211800,
     name: 'Alles Kulturhus, Hønefoss',
+    town: 'Hønefoss',
     imageUrl: '/thumbnails/Alles-Kulturhus.webp',
     date: '21. november',
     time: '18:00',
@@ -38,6 +41,7 @@ const christmasNovember2027 = [
   {
     id: 202711221900,
     name: 'Oslo Konserthus',
+    town: 'Oslo',
     imageUrl: '/thumbnails/Oslo_Konserthus_thumb.webp',
     date: '22. november',
     time: '19:00',
@@ -48,6 +52,7 @@ const christmasNovember2027 = [
   {
     id: 202711231800,
     name: 'Bølgen Kulturhus, Larvik',
+    town: 'Larvik',
     imageUrl: '/thumbnails/Bølgen_kulturhus_thumb.webp',
     date: '23. november',
     time: '18:00',
@@ -58,6 +63,7 @@ const christmasNovember2027 = [
   {
     id: 202711241900,
     name: 'Hjertnes Kulturhus, Sandefjord',
+    town: 'Sandefjord',
     imageUrl: '/thumbnails/Hjertnes_kulturhus_thumb.webp',
     date: '24. november',
     time: '19:00',
@@ -68,6 +74,7 @@ const christmasNovember2027 = [
   {
     id: 202711261800,
     name: 'Blå Grotte, Fredrikstad',
+    town: 'Fredrikstad',
     imageUrl: '/thumbnails/Blå_Grotte_thumb.webp',
     date: '26. november',
     time: '18:00',
@@ -78,6 +85,7 @@ const christmasNovember2027 = [
   {
     id: 202711281800,
     name: 'Kristiansand Domkirke',
+    town: 'Kristiansand',
     imageUrl: '/thumbnails/Kristiansand_domkirke_thumb.webp',
     date: '28. november',
     time: '18:00',
@@ -88,6 +96,7 @@ const christmasNovember2027 = [
   {
     id: 202711291900,
     name: 'Arendal Kulturhus',
+    town: 'Arendal',
     imageUrl: '/thumbnails/Arendal_kulturhus_thumb.webp',
     date: '29. november',
     time: '19:00',
@@ -98,6 +107,7 @@ const christmasNovember2027 = [
   {
     id: 202711301900,
     name: 'Nøtterøy Kulturhus',
+    town: 'Nøtterøy',
     imageUrl: '/thumbnails/Nøtterøy_kulturhus_thumb.webp',
     date: '30. november',
     time: '19:00',
@@ -107,10 +117,11 @@ const christmasNovember2027 = [
   },
 ]
 
-const christmasDecember2027 = [
+export const christmasDecember2027 = [
   {
     id: 202712021800,
     name: 'Lillestrøm Kulturhus',
+    town: 'Lillestrøm',
     imageUrl: '/thumbnails/Lillestrøm_Kultursenter.webp',
     date: '2. desember',
     time: '18:00',
@@ -121,6 +132,7 @@ const christmasDecember2027 = [
   {
     id: 202712041800,
     name: 'Askim Kulturhus',
+    town: 'Askim',
     imageUrl: '/thumbnails/Askim_Kulturhus.webp',
     date: '4. desember',
     time: '18:00',
@@ -131,6 +143,7 @@ const christmasDecember2027 = [
   {
     id: 202712061800,
     name: 'Maihaugsalen, Lillehammer',
+    town: 'Lillehammer',
     imageUrl: '/thumbnails/Maihaugsalen_thumb.webp',
     date: '6. desember',
     time: '18:00',
@@ -141,6 +154,7 @@ const christmasDecember2027 = [
   {
     id: 202712091800,
     name: 'Stormen, Bodø',
+    town: 'Bodø',
     imageUrl: '/thumbnails/Stormen_thumb.webp',
     date: '9. desember',
     time: '18:00',
@@ -151,6 +165,7 @@ const christmasDecember2027 = [
   {
     id: 202712101800,
     name: 'Kulturbadet Sandnessjøen',
+    town: 'Sandnessjøen',
     imageUrl: '/thumbnails/Kulturbadet_Sandnessjøen.webp',
     date: '10. desember',
     time: '18:00',
@@ -161,6 +176,7 @@ const christmasDecember2027 = [
   {
     id: 202712111900,
     name: 'Moss Kulturhus - Parkteatret',
+    town: 'Moss',
     imageUrl: '/thumbnails/Moss_Kulturhus_thumbnail.webp',
     date: '11. desember',
     time: '19:00',
@@ -171,6 +187,7 @@ const christmasDecember2027 = [
   {
     id: 202712121800,
     name: 'Asker kulturhus',
+    town: 'Asker',
     imageUrl: '/thumbnails/Asker_kulturhus_thumb.webp',
     date: '12. desember',
     time: '18:00',
@@ -181,6 +198,7 @@ const christmasDecember2027 = [
   {
     id: 202712131800,
     name: 'Parken Kulturhus, Ålesund',
+    town: 'Ålesund',
     imageUrl: '/thumbnails/Parken_kulturhus.webp',
     date: '13. desember',
     time: '18:00',
@@ -191,6 +209,7 @@ const christmasDecember2027 = [
   {
     id: 202712141900,
     name: 'Sandnes Kulturhus',
+    town: 'Sandnes',
     imageUrl: '/thumbnails/Sandnes_kulturhus_thumb.webp',
     date: '14. desember',
     time: '19:00',
@@ -201,6 +220,7 @@ const christmasDecember2027 = [
   {
     id: 202712151800,
     name: 'Stavanger Konserthus',
+    town: 'Stavanger',
     imageUrl: '/thumbnails/Stavanger_konserthus_thumb.webp',
     date: '15. desember',
     time: '18:00',
@@ -211,6 +231,7 @@ const christmasDecember2027 = [
   {
     id: 202712161900,
     name: 'Kulturhuset Tromsø',
+    town: 'Tromsø',
     imageUrl: '/thumbnails/Kulturhuset_tromsø_thumb.webp',
     date: '16. desember',
     time: '19:00',
@@ -221,6 +242,7 @@ const christmasDecember2027 = [
   {
     id: 202712171830,
     name: 'Grieghallen, Bergen',
+    town: 'Bergen',
     imageUrl: '/thumbnails/Grieghallen_Bergen_thumb.webp',
     date: '17. desember',
     time: '18:30',
@@ -231,6 +253,7 @@ const christmasDecember2027 = [
   {
     id: 202712181800,
     name: 'Festiviteten, Haugesund',
+    town: 'Haugesund',
     imageUrl: '/thumbnails/Festiviteten_Haugesund_thumb.webp',
     date: '18. desember',
     time: '18:00',
@@ -240,10 +263,11 @@ const christmasDecember2027 = [
   },
 ]
 
-const springTour2027 = [
+export const springTour2027 = [
   {
     id: 202704131800,
     name: 'Kulturbadet Sandnessjøen',
+    town: 'Sandnessjøen',
     imageUrl: '/thumbnails/Kulturbadet_Sandnessjøen.webp',
     date: '13. april',
     time: '18:00',
@@ -261,10 +285,13 @@ const springTour2027 = [
   },
 ]
 
-const summerShow2027 = [
+export const summerShow2027 = [
   {
     id: 202707080000,
     name: 'Teigen scene, Tønsberg',
+    town: 'Tønsberg',
+    shortDate: '8.–10. juli',
+    shortDateEn: '8–10 Jul',
     imageUrl: '/thumbnails/Sommershow_Tonsberg_2027_thumb.webp',
     date: '8., 9. og 10. juli',
     dateEn: '8, 9 and 10 July',
@@ -273,6 +300,9 @@ const summerShow2027 = [
   {
     id: 202707150000,
     name: 'Brygga Kulturhus, Halden',
+    town: 'Halden',
+    shortDate: '15.–17. juli',
+    shortDateEn: '15–17 Jul',
     imageUrl: '/thumbnails/Sommershow_Halden_2027_thumb.webp',
     date: '15., 16. og 17. juli',
     dateEn: '15, 16 and 17 July',
