@@ -179,6 +179,16 @@ const christmasDecember2027 = [
     pageUrl: '/konserter/asker-julekonsert-2027',
   },
   {
+    id: 202712131800,
+    name: 'Parken Kulturhus, Ålesund',
+    imageUrl: '/thumbnails/Parken_kulturhus.webp',
+    date: '13. desember',
+    time: '18:00',
+    isoDate: '2027-12-13T17:00:00.000Z',
+    ticketLink: 'https://www.parkenkulturhus.no/program/52169-christmas-with-nordic-tenors/',
+    pageUrl: '/konserter/alesund-julekonsert-2027',
+  },
+  {
     id: 202712141900,
     name: 'Sandnes Kulturhus',
     imageUrl: '/thumbnails/Sandnes_kulturhus_thumb.webp',

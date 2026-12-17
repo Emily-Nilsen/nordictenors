@@ -27,7 +27,7 @@ eventAttendanceMode: OfflineEventAttendanceMode
 
 ## Moss Kulturhus - Parkteatret
 
-Kom i førjulsstemning med Nordic Tenors sin julekonsert i Moss Kulturhus - Parkteatret lørdag 11. desember 2027. Opplev unike stemmer, varme, humor og et tradisjonelt julerepertoar med Jan-Tore Saltnes, Nils Georg Nilsen og Espen Solsbak.
+Kom i førjulsstemning med Nordic Tenors sin julekonsert i Moss Kulturhus - Parkteatret lørdag 11. desember 2027. Opplev unike stemmer, varme, humor og et tradisjonelt julerepertoar med Nils Georg Nilsen, Espen Solsbak og Edvard Sandbakken.
 
 {% categories %}
 {% category imageUrl="/halls/Moss_Kulturhus.webp" title="Moss Kulturhus - Parkteatret" /%}

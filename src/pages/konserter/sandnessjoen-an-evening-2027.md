@@ -29,7 +29,7 @@ eventAttendanceMode: OfflineEventAttendanceMode
 
 Våren 2027 skal Nordic Tenors igjen ut på veien med «An evening with Nordic Tenors». Dette blir en aften med sprudlende toner hvor magemusklene får kjørt seg. Forvent latter, gåsehud og noen høye toner som får taket til å lette.
 
-Opplev Jan-Tore Saltnes, Nils Georg Nilsen og Espen Solsbak i Kulturbadet Sandnessjøen tirsdag 13. april 2027.
+Opplev Nils Georg Nilsen, Espen Solsbak og Edvard Sandbakken i Kulturbadet Sandnessjøen tirsdag 13. april 2027.
 
 {% categories %}
 {% category imageUrl="/halls/Kulturbadet_Sandnessjøen.webp" title="Kulturbadet Sandnessjøen" /%}

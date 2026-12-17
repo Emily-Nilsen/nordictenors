@@ -27,7 +27,7 @@ eventAttendanceMode: OfflineEventAttendanceMode
 
 ## Bakkenteigen Kulturhus, Horten
 
-Kom i førjulsstemning med Nordic Tenors sin julekonsert i Bakkenteigen Kulturhus, Horten lørdag 20. november 2027. Opplev unike stemmer, varme, humor og et tradisjonelt julerepertoar med Jan-Tore Saltnes, Nils Georg Nilsen og Espen Solsbak.
+Kom i førjulsstemning med Nordic Tenors sin julekonsert i Bakkenteigen Kulturhus, Horten lørdag 20. november 2027. Opplev unike stemmer, varme, humor og et tradisjonelt julerepertoar med Nils Georg Nilsen, Espen Solsbak og Edvard Sandbakken.
 
 {% categories %}
 {% category imageUrl="/halls/Bakkenteigen_Kulturhus_Horten.webp" title="Bakkenteigen Kulturhus, Horten" /%}

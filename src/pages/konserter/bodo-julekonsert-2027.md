@@ -27,7 +27,7 @@ eventAttendanceMode: OfflineEventAttendanceMode
 
 ## Stormen, Bodø
 
-Kom i førjulsstemning med Nordic Tenors sin julekonsert i Stormen, Bodø torsdag 9. desember 2027. Opplev unike stemmer, varme, humor og et tradisjonelt julerepertoar med Jan-Tore Saltnes, Nils Georg Nilsen og Espen Solsbak.
+Kom i førjulsstemning med Nordic Tenors sin julekonsert i Stormen, Bodø torsdag 9. desember 2027. Opplev unike stemmer, varme, humor og et tradisjonelt julerepertoar med Nils Georg Nilsen, Espen Solsbak og Edvard Sandbakken.
 
 {% categories %}
 {% category imageUrl="/halls/Stormen_konserthus.webp" title="Stormen, Bodø" /%}

@@ -27,7 +27,7 @@ eventAttendanceMode: OfflineEventAttendanceMode
 
 ## Maihaugsalen, Lillehammer
 
-Kom i førjulsstemning med Nordic Tenors sin julekonsert i Maihaugsalen, Lillehammer mandag 6. desember 2027. Opplev unike stemmer, varme, humor og et tradisjonelt julerepertoar med Jan-Tore Saltnes, Nils Georg Nilsen og Espen Solsbak.
+Kom i førjulsstemning med Nordic Tenors sin julekonsert i Maihaugsalen, Lillehammer mandag 6. desember 2027. Opplev unike stemmer, varme, humor og et tradisjonelt julerepertoar med Nils Georg Nilsen, Espen Solsbak og Edvard Sandbakken.
 
 {% categories %}
 {% category imageUrl="/halls/Maihaugsalen.webp" title="Maihaugsalen, Lillehammer" /%}

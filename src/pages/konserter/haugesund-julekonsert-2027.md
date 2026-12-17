@@ -27,7 +27,7 @@ eventAttendanceMode: OfflineEventAttendanceMode
 
 ## Festiviteten, Haugesund
 
-Kom i førjulsstemning med Nordic Tenors sin julekonsert i Festiviteten, Haugesund lørdag 18. desember 2027. Opplev unike stemmer, varme, humor og et tradisjonelt julerepertoar med Jan-Tore Saltnes, Nils Georg Nilsen og Espen Solsbak.
+Kom i førjulsstemning med Nordic Tenors sin julekonsert i Festiviteten, Haugesund lørdag 18. desember 2027. Opplev unike stemmer, varme, humor og et tradisjonelt julerepertoar med Nils Georg Nilsen, Espen Solsbak og Edvard Sandbakken.
 
 {% categories %}
 {% category imageUrl="/halls/Festiviteten_Haugesund.webp" title="Festiviteten, Haugesund" /%}

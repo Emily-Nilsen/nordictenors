@@ -27,7 +27,7 @@ eventAttendanceMode: OfflineEventAttendanceMode
 
 ## Kristiansand Domkirke
 
-Kom i førjulsstemning med Nordic Tenors sin julekonsert i Kristiansand Domkirke søndag 28. november 2027. Opplev unike stemmer, varme, humor og et tradisjonelt julerepertoar med Jan-Tore Saltnes, Nils Georg Nilsen og Espen Solsbak.
+Kom i førjulsstemning med Nordic Tenors sin julekonsert i Kristiansand Domkirke søndag 28. november 2027. Opplev unike stemmer, varme, humor og et tradisjonelt julerepertoar med Nils Georg Nilsen, Espen Solsbak og Edvard Sandbakken.
 
 {% categories %}
 {% category imageUrl="/halls/Kristiansand_domkirke.webp" title="Kristiansand Domkirke" /%}
