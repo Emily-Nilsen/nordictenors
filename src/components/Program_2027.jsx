@@ -298,6 +298,17 @@ export const springTour2027 = [
     pageUrl: '/konserter/sandnessjoen-an-evening-2027',
   },
   {
+    id: 202704191900,
+    name: 'Østerås kirke',
+    town: 'Østerås',
+    imageUrl: '/thumbnails/Osteras_kirke_thumb.webp',
+    date: '19. april',
+    time: '19:00',
+    isoDate: '2027-04-19T17:00:00.000Z',
+    ticketLink: 'https://nordic-moments-as.hoopla.no/event/osteraas.kirke.19.04.2027.nordic.tenors',
+    pageUrl: '/konserter/osteras-an-evening-2027',
+  },
+  {
     id: 202704070000,
     name: 'An evening with Nordic Tenors',
     imageUrl: '/thumbnails/Varturne_2027_thumb.webp',
