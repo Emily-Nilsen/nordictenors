@@ -72,6 +72,17 @@ export const christmasNovember2027 = [
     pageUrl: '/konserter/sandefjord-julekonsert-2027',
   },
   {
+    id: 202711251800,
+    name: 'Kolben Kulturhus, Kolbotn',
+    town: 'Kolbotn',
+    imageUrl: '/thumbnails/Kolben_Kulturhus.webp',
+    date: '25. november',
+    time: '18:00',
+    isoDate: '2027-11-25T17:00:00.000Z',
+    ticketLink: 'https://www.nordrefolloscener.no/program/8924-christmas-with-nordic-tenors/',
+    pageUrl: '/konserter/kolbotn-julekonsert-2027',
+  },
+  {
     id: 202711261800,
     name: 'Blå Grotte, Fredrikstad',
     town: 'Fredrikstad',
@@ -264,6 +275,17 @@ export const christmasDecember2027 = [
 ]
 
 export const springTour2027 = [
+  {
+    id: 202704091900,
+    name: 'Kolben Kulturhus, Kolbotn',
+    town: 'Kolbotn',
+    imageUrl: '/thumbnails/Kolben_Kulturhus.webp',
+    date: '9. april',
+    time: '19:00',
+    isoDate: '2027-04-09T17:00:00.000Z',
+    ticketLink: 'https://www.nordrefolloscener.no/program/9210-nordic-tenors-varkonsert/',
+    pageUrl: '/konserter/kolbotn-an-evening-2027',
+  },
   {
     id: 202704131800,
     name: 'Kulturbadet Sandnessjøen',
