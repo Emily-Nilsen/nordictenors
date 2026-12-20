@@ -272,9 +272,31 @@ export const christmasDecember2027 = [
     ticketLink: 'https://www.festiviteten.no/program/52110-christmas-with-nordic-tenors-2027/',
     pageUrl: '/konserter/haugesund-julekonsert-2027',
   },
+  {
+    id: 202712211800,
+    name: 'Bærum Kulturhus, Sandvika',
+    town: 'Sandvika',
+    imageUrl: '/thumbnails/Bærum_kulturhus_thumb.webp',
+    date: '21. desember',
+    time: '18:00',
+    isoDate: '2027-12-21T17:00:00.000Z',
+    ticketLink: 'https://www.baerumkulturhus.no/arrangement/nordic-tenors-2027/',
+    pageUrl: '/konserter/sandvika-julekonsert-2027',
+  },
 ]
 
 export const springTour2027 = [
+  {
+    id: 202704071900,
+    name: 'Husebylåven, Skedsmokorset',
+    town: 'Skedsmokorset',
+    imageUrl: '/thumbnails/Varturne_2027_thumb.webp',
+    date: '7. april',
+    time: '19:00',
+    isoDate: '2027-04-07T17:00:00.000Z',
+    ticketLink: 'https://nordic-moments-as.hoopla.no/event/nordictenorshusebylaaven2027',
+    pageUrl: '/konserter/skedsmokorset-an-evening-2027',
+  },
   {
     id: 202704091900,
     name: 'Kolben Kulturhus, Kolbotn',
