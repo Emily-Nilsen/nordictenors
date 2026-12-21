@@ -283,6 +283,17 @@ export const christmasDecember2027 = [
     ticketLink: 'https://www.baerumkulturhus.no/arrangement/nordic-tenors-2027/',
     pageUrl: '/konserter/sandvika-julekonsert-2027',
   },
+  {
+    id: 202712221800,
+    name: 'Drammens Teater',
+    town: 'Drammen',
+    imageUrl: '/thumbnails/Drammens_Teater_thumb.webp',
+    date: '22. desember',
+    time: '18:00 og 20:00',
+    isoDate: '2027-12-22T17:00:00.000Z',
+    ticketLink: 'https://www.drammensteater.no/program/52972-christmas-with-nordic-tenors/',
+    pageUrl: '/konserter/drammen-julekonsert-2027',
+  },
 ]
 
 export const springTour2027 = [
@@ -307,6 +318,17 @@ export const springTour2027 = [
     isoDate: '2027-04-09T17:00:00.000Z',
     ticketLink: 'https://www.nordrefolloscener.no/program/9210-nordic-tenors-varkonsert/',
     pageUrl: '/konserter/kolbotn-an-evening-2027',
+  },
+  {
+    id: 202704101800,
+    name: 'Drammens Teater',
+    town: 'Drammen',
+    imageUrl: '/thumbnails/Drammens_Teater_thumb.webp',
+    date: '10. april',
+    time: '18:00',
+    isoDate: '2027-04-10T16:00:00.000Z',
+    ticketLink: 'https://www.drammensteater.no/program/52976-an-evening-with-nordic-tenors/',
+    pageUrl: '/konserter/drammen-an-evening-2027',
   },
   {
     id: 202704131800,
