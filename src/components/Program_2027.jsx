@@ -273,6 +273,17 @@ export const christmasDecember2027 = [
     pageUrl: '/konserter/haugesund-julekonsert-2027',
   },
   {
+    id: 202712201800,
+    name: 'Olavshallen, Trondheim',
+    town: 'Trondheim',
+    imageUrl: '/thumbnails/Olavshallen_thumb.webp',
+    date: '20. desember',
+    time: '18:00',
+    isoDate: '2027-12-20T17:00:00.000Z',
+    ticketLink: 'https://www.olavshallen.no/forestillinger/2026-12-21-christmas-with-nordic-tenors',
+    pageUrl: '/konserter/trondheim-julekonsert-2027',
+  },
+  {
     id: 202712211800,
     name: 'Bærum Kulturhus, Sandvika',
     town: 'Sandvika',
