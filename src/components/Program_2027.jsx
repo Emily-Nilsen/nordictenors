@@ -94,6 +94,17 @@ export const christmasNovember2027 = [
     pageUrl: '/konserter/fredrikstad-julekonsert-2027',
   },
   {
+    id: 202711271900,
+    name: 'Ullensaker Kulturhus',
+    town: 'Ullensaker',
+    imageUrl: '/thumbnails/Ullensaker_Kulturhus.webp',
+    date: '27. november',
+    time: '19:00',
+    isoDate: '2027-11-27T18:00:00.000Z',
+    ticketLink: 'https://www.ullensakerkulturhus.no/program/nordic-tenors/',
+    pageUrl: '/konserter/ullensaker-julekonsert-2027',
+  },
+  {
     id: 202711281800,
     name: 'Kristiansand Domkirke',
     town: 'Kristiansand',
