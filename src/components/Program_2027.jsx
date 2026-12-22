@@ -284,6 +284,17 @@ export const christmasDecember2027 = [
     pageUrl: '/konserter/haugesund-julekonsert-2027',
   },
   {
+    id: 202712191800,
+    name: 'Voss Kulturhus',
+    town: 'Voss',
+    imageUrl: '/thumbnails/Voss_Kulturhus.webp',
+    date: '19. desember',
+    time: '18:00',
+    isoDate: '2027-12-19T17:00:00.000Z',
+    ticketLink: 'https://vosskulturhus.no/mulig-konsert-med-nordic-tenors-t6jcc4y',
+    pageUrl: '/konserter/voss-julekonsert-2027',
+  },
+  {
     id: 202712201800,
     name: 'Olavshallen, Trondheim',
     town: 'Trondheim',
